@@ -5,8 +5,7 @@ Teal, a struggling creative, spends everyday at his computer struggling to work 
    width="300"
    height="300"/>
 </p>
-A Personal Matter is an turn-based RPG game demo that I made inspired by the likes of Undertale and Omori. For it, I learned the basics of Gamemaker Studio 2 and worked over the course of the Summer to write the story, program the core mechanics, and create the art assets that you see within the game. 
-\
+A Personal Matter is an turn-based RPG game demo that I made inspired by the likes of Undertale and Omori. For it, I learned the basics of Gamemaker Studio 2 and worked over the course of the Summer to write the story, program the core mechanics, and create the art assets that you see within the game. \
 If you want to check this game out you can find it [here.](https://terraformer20.itch.io/a-personal-matter-demo)
 
 ## Un-bee-lievable Hive
