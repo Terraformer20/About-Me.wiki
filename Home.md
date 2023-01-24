@@ -6,3 +6,4 @@
 
 ## Directory
 1. [Projects](https://github.com/Terraformer20/About-Me/wiki/Projects)
+2. [Games](https://github.com/Terraformer20/About-Me/wiki/Games)
