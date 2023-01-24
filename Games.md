@@ -1,11 +1,14 @@
 ## A Personal Matter Demo
 Teal, a struggling creative, spends everyday at his computer struggling to work and come up with any ideas. Instead, Teal is content to spend his days in his head living out his fantasies of being a hero and saving the world. Yet, when his old friend Himiko suddenly reaches out to him to meet up after a year of silence, Teal is sent into a spiral, escaping into his fictional world yet again. Will he finally be able to escape the walls that suffocate him or will he continue to waste away, play and find out!
+
 <p align="center";>
   <img src="https://user-images.githubusercontent.com/26614785/214214389-ff2b4e24-aa76-4279-925e-12af0f5a2b2f.png" 
    width="300"
    height="300"/>
 </p>
-A Personal Matter is an turn-based RPG game demo that I made inspired by the likes of Undertale and Omori. For it, I learned the basics of Gamemaker Studio 2 and worked over the course of the Summer to write the story, program the core mechanics, and create the art assets that you see within the game. \
+
+A Personal Matter is an turn-based RPG game demo that I made inspired by the likes of Undertale and Omori. For it, I learned the basics of Gamemaker Studio 2 and worked over the course of the Summer to write the story, program the core mechanics, and create the art assets that you see within the game.   
+  
 If you want to check this game out you can find it [here.](https://terraformer20.itch.io/a-personal-matter-demo)
 
 ## Un-bee-lievable Hive
