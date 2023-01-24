@@ -5,7 +5,7 @@ Teal, a struggling creative, spends everyday at his computer struggling to work 
    width="300"
    height="300"/>
 </p>
-
+A Personal Matter is an turn-based RPG game demo that I made inspired by the likes of Undertale and Omori.
 
 ## Un-bee-lievable Hive
 ## Package Runner 20XX
