@@ -1,2 +1,2 @@
-# Projects
-# About Me
+## Projects
+## About Me
