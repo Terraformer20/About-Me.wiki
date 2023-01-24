@@ -12,6 +12,11 @@ The main premise of the game is a level-based speedrunning, platforming game ins
   width="900"/>
 </p>
 
+Created over a period of 2 months with a team of 6 people, this game was the largest group project I have worked on, dedicating numerous ours to its creation.
+<br><br>
+Trailer: [https://www.youtube.com/watch?v=qSxFnLKK81A](https://www.youtube.com/watch?v=qSxFnLKK81A)
+Game: [https://explosivejam.itch.io/package-runner-20xx](https://explosivejam.itch.io/package-runner-20xx)
+
 ## Un-bee-lievable Hive
 <p align="center";>
   <img src="https://user-images.githubusercontent.com/26614785/214217073-ddd19cb7-597e-45a2-9304-f26dd44bfc3f.png"/>
