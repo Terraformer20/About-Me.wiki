@@ -1,9 +1,11 @@
 ## Scheme Interpreter
-During the Fall 2019 semester, for CS61A, I designed an interpreter for Scheme using python. This
+During the Fall 2019 semester, for CS61A and given an initial framework, I designed an interpreter for Scheme using python. This utilized the reaad-eval-print loop parsing input and handling the different operations commonly used in scheme.
 ## Gitlet
 In Spring 2020, for CS61B, I designed a version control system similar to git called gitlet. Using the principles behind git, I designed gitlet with the same general principles. It used a series of branching trees and blobs to act as version control. I also needed to implement functionality like committing, branching, merging, and a locally stored remote repository system.
 ## Book Music Generator
-
+I created a barebones program that took an initial text and parsed it into a song. It took in a piece of text, broke it down into its words and punctuations, and using midi would create music. Words were memoized so that they would play the same note every time they appeared and certain punctuation would cause shifts in the tempo or the type of note being played (half note / quarter note for example).
+Code: [https://github.com/Terraformer20/BookMusicGenerator](https://github.com/Terraformer20/BookMusicGenerator)
 ## Security System Design
-
+For my CS161 class, we designed our own secure system with a number of constraints. This required us to utilize things we learned throughout the course like RSA encryption, slower password hashing, public-private key encryption, hashing, and more. It also required us to consider the many different avenues of attacks on a system like this. We also needed to consider the other requirements like being able to give and remove access to someone making sure additions to stored data ran in constant time.
 ## Operating System Design
+One of the hardest projects I had to do over the course of my college studies was for CS162. In this, we had to design basically from the ground up an operating system. This included multiple threads, thread selection, context switching, kernel space, user space, and other fundamental features of modern operating system. 
