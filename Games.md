@@ -7,9 +7,7 @@ In a distant future, mega corporations rule the world, corruption runs rampant i
 The main premise of the game is a level-based speedrunning, platforming game inspired by the likes of Super Meat Boy where you can carry and throw your packages to defeat enemies on a mission to get to your destination with the package in tow. On the way you will meet a number of deadly and dangerud challenges. But again, who cares about your life, all that matters is that packages make it on time, every time and that's a PDS (Package delivery service™) guarantee!!! *This message was sponsored by Terra Corp* <br>
 
 <p align="center";>
-  <img src="https://user-images.githubusercontent.com/26614785/214219808-294d58d9-4af0-4dd8-bfb7-aff3dfd9700b.png"
-  height="540"
-  width="900"/>
+  <img src="https://user-images.githubusercontent.com/26614785/214219808-294d58d9-4af0-4dd8-bfb7-aff3dfd9700b.png"/>
 </p>
 
 Created over a period of 2 months with a team of 6 people, this game was the largest group project I have worked on, dedicating numerous ours to its creation. Below is the link to the design doc, trailer (edited by me), and the game itself. I would greatly appreciate if you could take some time to check it out!
