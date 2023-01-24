@@ -2,8 +2,8 @@
 Teal, a struggling creative, is unable to 
 <p align="center";>
   <img src="https://user-images.githubusercontent.com/26614785/214214389-ff2b4e24-aa76-4279-925e-12af0f5a2b2f.png" 
-   width="400"
-   height="400"/>
+   width="200"
+   height="200"/>
 </p>
 
 ## Un-bee-lievable Hive
