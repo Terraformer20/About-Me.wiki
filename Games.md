@@ -48,7 +48,6 @@ A short atmospheric horror game inspired by Fydor Dostoevsky's Crime and Punishm
   height="540"
   width="900"/>
 </p>
-![image](https://user-images.githubusercontent.com/26614785/214221294-9fbce787-5108-40e5-b8ad-04f1f27a70b2.png)
-
+![Screenshot 2023-01-23 215108](https://user-images.githubusercontent.com/26614785/214221429-72aefc7a-c21f-4dd5-85d7-557b5d139d5e.png)
 
 A link to play the game can be found [here.](https://terraformer20.itch.io/the-crime)
