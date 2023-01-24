@@ -2,6 +2,7 @@
 <p align="center">
   <img src="https://user-images.githubusercontent.com/26614785/214208730-c54cec86-d2b9-494b-990c-09b8c043bfcb.png" />
 </p>
+Hello!
 
 ## Directory
 1. [Projects](https://github.com/Terraformer20/About-Me/wiki/Projects)
