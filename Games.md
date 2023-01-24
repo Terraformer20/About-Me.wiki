@@ -45,7 +45,7 @@ If you want to check this game out you can find it [here.](https://terraformer20
 A short atmospheric horror game inspired by Fydor Dostoevsky's Crime and Punishment. This game was created as a final creative project for a literature class I took on the works of Dostoevsky. This was my first foray into the world of Unity3D, lighting, and audio, in addition to a more atmospheric style of game.
 <br>
 <p align="center";>
-  <img src="(https://user-images.githubusercontent.com/26614785/214220880-a3dc9c0c-8811-4c8e-9924-db868cde96c9.png"
+  <img src="(https://user-images.githubusercontent.com/26614785/214221067-8ffa55d9-25e2-4166-b3a0-866376fc748e.png"
   height="540"
   width="900"/>
 </p>
