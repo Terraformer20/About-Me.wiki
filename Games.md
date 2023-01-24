@@ -12,8 +12,9 @@ The main premise of the game is a level-based speedrunning, platforming game ins
   width="900"/>
 </p>
 
-Created over a period of 2 months with a team of 6 people, this game was the largest group project I have worked on, dedicating numerous ours to its creation.
+Created over a period of 2 months with a team of 6 people, this game was the largest group project I have worked on, dedicating numerous ours to its creation. Below is the link to the design doc, trailer (edited by me), and the game itself. I would greatly appreciate if you could take some time to check it out!
 <br><br>
+Design Doc: [https://docs.google.com/document/d/1eMzMYoXqIHc8FeJoJq3qMh_8wdzAsyNbZu9Mzga3_ZQ/edit?usp=sharing](https://docs.google.com/document/d/1eMzMYoXqIHc8FeJoJq3qMh_8wdzAsyNbZu9Mzga3_ZQ/edit?usp=sharing)<br>
 Trailer: [https://www.youtube.com/watch?v=qSxFnLKK81A](https://www.youtube.com/watch?v=qSxFnLKK81A) <br>
 Game: [https://explosivejam.itch.io/package-runner-20xx](https://explosivejam.itch.io/package-runner-20xx)
 
