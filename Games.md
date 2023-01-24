@@ -9,7 +9,7 @@ The main premise of the game is a level-based speedrunning, platforming game ins
 <p align="center";>
   <img src="https://user-images.githubusercontent.com/26614785/214219808-294d58d9-4af0-4dd8-bfb7-aff3dfd9700b.png"
   height="540"
-  width="960"/>
+  width="900"/>
 </p>
 
 ## Un-bee-lievable Hive
