@@ -1,3 +1,9 @@
+## Package Runner 20XX
+
+## Un-bee-lievable Hive
+Defend the hive! As commander of a hive of bees it is up to you to amass an army and protect your queen from the evil invaders or die trying. Assign bees to the breeding zone to create more workers to help. Command your bees to procure more honey to upgrade your hives weapons and train your bees. Or send your workers out into the field to fight on the frontlines and destroy invading plant aliens. In this strategy game, you will need to manage your resources to protect the hive for as long as possible.
+
+
 ## A Personal Matter Demo
 Teal, a struggling creative, spends everyday at his computer struggling to work and come up with any ideas. Instead, Teal is content to spend his days in his head living out his fantasies of being a hero and saving the world. Yet, when his old friend Himiko suddenly reaches out to him to meet up after a year of silence, Teal is sent into a spiral, escaping into his fictional world yet again. Will he finally be able to escape the walls that suffocate him or will he continue to waste away, play and find out!
 
@@ -11,7 +17,4 @@ A Personal Matter is an turn-based RPG game demo that I made inspired by the lik
   
 If you want to check this game out you can find it [here.](https://terraformer20.itch.io/a-personal-matter-demo)
 
-## Un-bee-lievable Hive
-Defend the hive! As commander of a hive of bees it is up to you to amass an army and protect your queen from the evil invaders or die trying. Assign bees to the breeding zone to create more workers to help
-## Package Runner 20XX
 ## The Crime
